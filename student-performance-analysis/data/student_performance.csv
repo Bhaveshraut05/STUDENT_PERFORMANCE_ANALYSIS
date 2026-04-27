@@ -1,0 +1,201 @@
+student_id,gender,stream,family_income,parent_education,study_hours_per_day,attendance_pct,sleep_hours,social_media_hrs,part_time_job,has_coaching,commute_time_min,maths_marks,science_marks,english_marks,history_marks,computer_marks,avg_marks,grade,result
+S001,Male,Mechanical,High,Graduate,5.6,86.6,7.3,2.6,0,0,45,49.4,60.3,77.5,72.8,80.0,68.0,B,Pass
+S002,Female,Computer Science,Middle,HSC,1.7,46.1,6.3,1.1,0,1,30,55.3,61.1,61.0,66.8,63.0,61.4,B,Pass
+S003,Male,Mechanical,Middle,Graduate,5.2,70.5,6.9,3.7,1,1,60,93.5,69.1,98.2,100.0,100.0,92.2,A+,Pass
+S004,Female,Civil,Middle,Graduate,5.4,71.2,7.7,2.8,0,1,45,81.8,76.6,94.9,84.2,93.5,86.2,A,Pass
+S005,Female,Mechanical,High,Post-Graduate,2.8,88.0,6.4,3.7,0,0,45,45.3,64.7,65.1,68.9,67.2,62.2,B,Pass
+S006,Female,Computer Science,Low,HSC,4.9,76.0,7.0,3.3,0,1,30,39.5,49.3,62.5,53.8,62.7,53.6,C,Pass
+S007,Male,Mechanical,High,Below 10th,1.8,62.5,7.3,4.2,0,1,60,46.1,64.6,72.8,59.2,70.5,62.6,B,Pass
+S008,Male,Mechanical,High,Graduate,6.8,56.0,7.8,4.1,1,0,15,68.9,64.1,84.0,73.9,75.0,73.2,B+,Pass
+S009,Male,Mechanical,Low,HSC,3.8,65.8,8.7,4.4,0,0,45,54.5,61.3,62.8,55.5,61.6,59.1,C,Pass
+S010,Male,Computer Science,Middle,HSC,4.1,77.5,8.7,2.4,0,0,15,69.7,70.9,79.5,75.2,77.1,74.5,B+,Pass
+S011,Female,Civil,Middle,Graduate,6.4,76.8,7.1,4.6,0,1,30,83.8,88.7,94.5,100.0,97.0,92.8,A+,Pass
+S012,Female,Civil,High,Graduate,3.9,73.2,6.5,2.3,0,0,15,42.0,64.2,75.6,62.5,73.1,63.5,B,Pass
+S013,Male,Electronics,High,Below 10th,5.3,66.4,9.4,3.2,0,0,45,28.5,60.9,50.6,58.8,67.5,53.3,C,Fail
+S014,Male,Electronics,High,Graduate,2.3,73.1,7.5,5.9,1,1,90,69.2,72.4,78.4,83.5,76.7,76.0,B+,Pass
+S015,Male,Computer Science,Middle,Graduate,3.2,90.0,7.3,3.6,1,0,30,33.8,33.7,46.3,60.5,57.8,46.4,D,Fail
+S016,Female,Civil,Low,Post-Graduate,1.7,60.6,5.6,1.4,0,0,15,82.4,76.9,84.2,76.6,76.9,79.4,B+,Pass
+S017,Male,Mechanical,Middle,Below 10th,3.8,76.5,7.7,5.3,0,0,45,35.1,59.8,72.3,55.4,52.5,55.0,C,Pass
+S018,Male,Mechanical,Middle,Post-Graduate,6.1,98.7,5.9,4.6,1,0,15,57.9,65.5,74.0,90.3,79.9,73.5,B+,Pass
+S019,Female,Mechanical,Middle,Below 10th,4.6,83.8,6.3,4.8,0,0,30,41.4,43.4,71.6,49.4,62.5,53.7,C,Pass
+S020,Male,Computer Science,Low,Graduate,5.8,69.6,5.3,3.4,0,0,30,55.8,57.0,60.8,49.3,74.8,59.5,C,Pass
+S021,Female,Computer Science,Middle,Graduate,2.4,85.3,6.2,3.6,0,1,15,61.0,59.8,63.7,50.2,83.1,63.6,B,Pass
+S022,Female,Computer Science,High,Post-Graduate,2.6,65.5,6.9,2.8,0,1,90,58.9,69.5,78.7,80.2,78.5,73.2,B+,Pass
+S023,Male,Electronics,High,Graduate,3.4,76.1,5.2,2.1,1,1,30,42.4,37.7,42.6,34.9,56.7,42.9,D,Fail
+S024,Female,Computer Science,High,Below 10th,5.2,97.8,5.8,5.4,1,1,45,32.9,49.9,61.0,49.4,61.8,51.0,C,Fail
+S025,Female,Civil,High,Graduate,4.8,100.0,6.7,2.5,1,0,15,52.1,64.4,72.0,63.6,70.4,64.5,B,Pass
+S026,Male,Electronics,High,HSC,4.2,52.1,5.4,2.4,0,0,120,32.7,45.8,38.1,59.3,59.1,47.0,D,Fail
+S027,Female,Electronics,Low,Post-Graduate,5.3,85.8,5.4,2.4,0,1,15,42.1,54.9,50.3,45.0,61.0,50.7,C,Pass
+S028,Female,Computer Science,High,Below 10th,3.9,100.0,5.9,5.9,0,0,30,42.4,49.2,55.6,56.0,69.1,54.5,C,Pass
+S029,Female,Mechanical,Middle,HSC,4.2,68.4,5.3,4.4,1,1,15,35.2,26.7,46.3,42.3,37.3,37.6,F,Fail
+S030,Male,Mechanical,Middle,Graduate,6.5,79.6,7.5,2.5,1,0,15,89.1,68.1,68.7,80.2,61.3,73.5,B+,Pass
+S031,Male,Mechanical,Middle,HSC,3.1,97.1,5.7,3.0,0,0,15,42.3,65.5,61.7,59.9,66.8,59.2,C,Pass
+S032,Male,Computer Science,High,Graduate,4.5,69.1,7.6,3.9,1,0,30,55.1,81.8,73.4,67.1,75.4,70.6,B+,Pass
+S033,Male,Mechanical,Middle,Graduate,7.1,82.3,7.8,4.4,1,0,15,100.0,91.3,100.0,100.0,100.0,98.3,A+,Pass
+S034,Male,Computer Science,Middle,Graduate,4.4,75.2,5.5,0.7,0,1,30,64.5,67.1,79.3,80.4,74.3,73.1,B+,Pass
+S035,Male,Civil,Middle,Post-Graduate,5.5,49.0,6.8,4.5,0,0,45,75.8,65.0,70.0,79.9,81.6,74.5,B+,Pass
+S036,Female,Electronics,High,Graduate,3.1,80.8,6.3,2.8,1,1,15,63.8,81.0,92.1,78.5,82.6,79.6,B+,Pass
+S037,Female,Computer Science,High,Below 10th,7.7,73.4,5.6,2.1,0,1,60,71.9,66.4,87.9,78.5,83.8,77.7,B+,Pass
+S038,Male,Electronics,Low,HSC,0.5,89.0,6.4,2.5,0,1,15,38.4,51.1,49.9,42.3,52.2,46.8,D,Pass
+S039,Female,Mechanical,Low,HSC,2.2,100.0,6.5,4.3,1,1,45,78.5,86.0,72.2,81.7,80.1,79.7,B+,Pass
+S040,Male,Computer Science,Middle,Below 10th,2.3,85.6,7.6,5.7,1,1,60,72.4,72.9,75.2,74.1,91.2,77.2,B+,Pass
+S041,Male,Civil,Low,Graduate,7.1,70.9,7.9,3.3,0,1,45,46.3,49.4,62.0,49.4,48.8,51.2,C,Pass
+S042,Male,Electronics,Middle,Below 10th,4.8,82.3,5.6,3.9,0,1,15,52.1,74.4,66.4,72.5,61.2,65.3,B,Pass
+S043,Female,Civil,Low,Below 10th,3.7,78.8,6.4,1.9,0,0,15,45.8,73.3,80.1,84.4,78.9,72.5,B+,Pass
+S044,Male,Civil,Middle,Post-Graduate,1.9,90.3,7.4,3.8,0,0,15,37.1,40.3,50.1,55.5,58.7,48.3,D,Pass
+S045,Male,Computer Science,High,Post-Graduate,4.9,55.9,8.1,4.3,0,0,15,71.7,87.4,74.2,74.2,66.2,74.7,B+,Pass
+S046,Female,Mechanical,High,HSC,4.4,59.7,4.1,0.9,0,0,45,22.8,24.6,34.6,29.8,42.3,30.8,F,Fail
+S047,Male,Computer Science,Low,HSC,3.0,47.4,8.2,2.3,0,1,120,75.9,79.1,90.3,84.5,77.0,81.4,A,Pass
+S048,Female,Mechanical,Low,Post-Graduate,1.5,84.5,6.6,4.3,0,1,30,26.6,39.5,47.3,43.8,45.9,40.6,D,Fail
+S049,Male,Electronics,Middle,Graduate,2.2,75.7,8.5,0.5,0,1,60,53.2,50.7,54.2,63.2,59.8,56.2,C,Pass
+S050,Female,Electronics,Middle,HSC,4.6,67.0,6.3,2.5,0,0,30,68.3,61.9,75.2,79.8,85.8,74.2,B+,Pass
+S051,Male,Civil,Middle,Graduate,4.8,65.8,5.9,4.0,0,0,120,30.6,58.5,61.1,61.0,60.6,54.4,C,Fail
+S052,Male,Computer Science,Middle,Post-Graduate,4.3,68.0,6.8,0.6,1,1,30,64.7,63.4,78.5,68.4,81.2,71.2,B+,Pass
+S053,Female,Electronics,Middle,Below 10th,3.9,63.0,8.1,2.5,0,1,15,60.2,41.5,55.6,58.1,55.9,54.3,C,Pass
+S054,Female,Computer Science,Low,Post-Graduate,1.0,71.5,6.8,3.2,0,0,15,37.8,45.4,52.0,47.1,58.8,48.2,D,Pass
+S055,Male,Computer Science,High,Graduate,4.3,69.1,4.2,4.4,1,0,15,47.9,45.3,51.6,35.6,43.1,44.7,D,Pass
+S056,Male,Mechanical,Middle,HSC,2.3,95.5,7.6,1.2,0,0,15,72.3,65.1,71.4,89.3,86.5,76.9,B+,Pass
+S057,Male,Electronics,Middle,Post-Graduate,4.3,80.5,5.0,4.8,0,0,90,45.7,49.7,51.9,60.2,46.8,50.9,C,Pass
+S058,Female,Civil,Middle,Below 10th,5.0,64.5,5.7,3.6,0,1,60,36.6,40.0,58.5,56.9,45.2,47.4,D,Pass
+S059,Female,Electronics,Middle,Graduate,3.0,67.8,5.5,4.9,1,0,15,68.1,86.7,91.8,81.3,90.8,83.7,A,Pass
+S060,Female,Computer Science,Middle,Graduate,2.4,92.8,4.8,4.8,0,0,45,29.7,47.8,38.5,17.1,50.4,36.7,F,Fail
+S061,Female,Civil,Middle,HSC,6.0,82.3,5.4,3.6,0,1,30,50.4,61.6,56.9,56.7,69.0,58.9,C,Pass
+S062,Female,Computer Science,Middle,Post-Graduate,4.8,80.1,5.7,3.8,0,0,15,57.3,72.4,83.1,75.2,73.8,72.4,B+,Pass
+S063,Male,Computer Science,High,Graduate,3.1,86.1,6.1,0.5,0,0,120,43.1,52.9,59.5,55.7,67.1,55.7,C,Pass
+S064,Male,Mechanical,Middle,HSC,0.5,98.2,6.7,1.1,1,1,30,63.3,56.0,65.9,72.7,60.8,63.7,B,Pass
+S065,Female,Electronics,High,HSC,4.1,59.0,6.4,1.6,0,0,45,63.0,61.3,82.7,71.1,83.7,72.4,B+,Pass
+S066,Male,Electronics,Low,Below 10th,5.3,65.6,5.2,2.6,1,0,30,50.7,65.5,70.0,72.6,77.0,67.2,B,Pass
+S067,Female,Civil,Middle,Graduate,6.2,51.6,6.6,4.5,1,0,30,50.4,60.5,71.1,68.1,70.6,64.1,B,Pass
+S068,Female,Computer Science,Middle,HSC,3.0,82.9,7.9,0.4,1,0,120,76.7,63.5,95.9,83.9,85.9,81.2,A,Pass
+S069,Female,Civil,Low,Graduate,3.0,70.7,7.8,2.6,0,0,60,42.5,68.8,70.5,59.2,74.5,63.1,B,Pass
+S070,Male,Mechanical,Middle,Post-Graduate,3.4,66.6,6.9,1.1,0,0,30,65.1,78.3,85.7,69.1,71.2,73.9,B+,Pass
+S071,Female,Computer Science,Low,Post-Graduate,5.7,65.3,7.5,0.8,0,0,60,77.3,81.5,87.9,82.6,84.7,82.8,A,Pass
+S072,Male,Computer Science,Low,Below 10th,2.1,85.7,7.8,5.3,1,1,30,62.4,66.4,66.6,57.7,69.3,64.5,B,Pass
+S073,Male,Computer Science,Middle,HSC,4.0,74.0,8.3,3.2,1,1,30,64.7,73.3,87.6,68.1,70.9,72.9,B+,Pass
+S074,Male,Civil,Middle,Graduate,2.5,68.6,8.7,5.6,0,1,45,50.7,56.5,75.6,62.4,77.9,64.6,B,Pass
+S075,Female,Electronics,Middle,HSC,4.7,93.6,6.4,4.9,0,1,30,57.0,62.3,74.6,57.4,71.3,64.5,B,Pass
+S076,Male,Computer Science,Low,Graduate,1.4,61.4,6.5,1.7,1,0,60,44.3,46.3,58.2,53.5,56.3,51.7,C,Pass
+S077,Male,Computer Science,Low,Graduate,4.9,58.3,8.4,0.3,0,0,30,62.0,49.6,60.5,66.6,58.1,59.4,C,Pass
+S078,Male,Civil,Low,Graduate,3.3,100.0,8.5,6.2,0,1,15,59.4,72.6,81.7,69.8,69.8,70.7,B+,Pass
+S079,Male,Computer Science,Low,HSC,3.8,70.9,8.5,2.5,0,0,90,53.1,64.0,68.5,67.6,66.0,63.8,B,Pass
+S080,Male,Mechanical,Low,HSC,5.1,68.4,4.2,1.4,0,1,15,30.7,42.2,48.0,47.8,57.1,45.2,D,Fail
+S081,Male,Computer Science,High,HSC,6.3,65.8,6.6,4.1,0,1,60,66.8,76.8,87.6,78.8,86.4,79.3,B+,Pass
+S082,Male,Civil,High,HSC,1.1,74.1,4.0,3.3,1,0,90,36.9,40.4,51.4,30.2,54.4,42.7,D,Fail
+S083,Male,Electronics,Low,Graduate,6.0,87.0,7.6,2.1,0,1,60,93.1,95.8,98.4,93.8,99.5,96.1,A+,Pass
+S084,Female,Computer Science,Middle,Graduate,5.2,86.5,6.9,2.6,1,0,90,75.8,93.5,89.7,90.4,77.5,85.4,A,Pass
+S085,Female,Civil,High,Post-Graduate,3.7,83.6,6.9,3.3,1,0,30,65.2,56.2,70.5,59.0,61.4,62.5,B,Pass
+S086,Female,Electronics,Middle,Post-Graduate,6.7,72.1,6.6,3.2,0,0,30,70.0,58.2,84.5,73.4,71.1,71.4,B+,Pass
+S087,Male,Mechanical,Middle,HSC,4.5,55.1,8.2,4.2,0,0,45,53.4,75.6,72.1,57.5,74.7,66.7,B,Pass
+S088,Female,Electronics,Middle,HSC,6.5,80.0,6.5,2.6,0,0,15,67.8,100.0,83.9,86.6,82.7,84.2,A,Pass
+S089,Female,Computer Science,Middle,Graduate,3.1,97.3,7.9,2.6,1,1,120,76.3,84.8,92.8,89.5,95.3,87.7,A,Pass
+S090,Female,Computer Science,Middle,Graduate,2.6,91.0,7.4,4.0,0,0,45,44.4,45.6,61.3,57.5,58.7,53.5,C,Pass
+S091,Female,Computer Science,Middle,Below 10th,6.4,73.6,7.2,3.6,0,1,45,68.7,74.1,88.2,85.3,86.1,80.5,A,Pass
+S092,Female,Computer Science,Middle,Graduate,8.1,87.2,7.3,4.7,0,0,45,86.9,88.9,92.1,100.0,95.3,92.6,A+,Pass
+S093,Male,Computer Science,High,HSC,5.3,70.6,6.9,2.7,1,0,45,92.5,95.9,100.0,74.5,100.0,92.6,A+,Pass
+S094,Female,Computer Science,Low,Graduate,5.8,75.2,5.6,3.0,1,1,15,75.6,71.0,83.9,64.6,79.6,74.9,B+,Pass
+S095,Male,Civil,Middle,Graduate,3.3,58.7,7.6,1.4,1,0,15,54.2,63.8,63.1,55.3,76.2,62.5,B,Pass
+S096,Male,Computer Science,High,Post-Graduate,1.8,71.6,7.6,5.3,1,1,30,32.7,35.6,49.1,44.3,48.6,42.1,D,Fail
+S097,Female,Electronics,Low,Graduate,3.8,78.0,6.6,1.0,0,0,15,56.3,55.0,61.8,56.7,61.3,58.2,C,Pass
+S098,Female,Computer Science,Middle,Post-Graduate,6.9,73.6,7.6,3.4,0,0,45,49.1,53.8,65.5,59.9,72.4,60.1,B,Pass
+S099,Male,Computer Science,Middle,HSC,0.9,86.8,7.8,1.8,0,1,15,49.8,64.1,58.7,45.5,58.2,55.3,C,Pass
+S100,Female,Mechanical,Middle,HSC,3.3,100.0,5.4,3.6,0,0,90,30.2,48.9,39.4,34.1,46.8,39.9,F,Fail
+S101,Male,Civil,High,Below 10th,0.8,94.5,6.6,4.2,0,1,15,48.4,53.6,52.6,40.6,37.0,46.4,D,Pass
+S102,Male,Electronics,Middle,Post-Graduate,4.4,71.7,6.3,0.6,0,0,30,42.1,64.2,76.2,82.6,78.9,68.8,B,Pass
+S103,Female,Computer Science,Middle,HSC,5.8,65.8,5.8,2.8,0,0,90,63.0,71.9,66.0,58.8,65.5,65.0,B,Pass
+S104,Male,Civil,High,Graduate,2.0,66.9,7.2,0.5,0,1,45,74.7,76.6,81.8,95.8,88.1,83.4,A,Pass
+S105,Female,Computer Science,Low,Graduate,3.5,62.3,5.9,5.2,0,1,30,47.1,58.2,60.2,62.8,60.0,57.7,C,Pass
+S106,Female,Electronics,High,Post-Graduate,6.6,76.5,6.3,2.4,0,0,60,76.6,85.2,83.5,80.9,85.9,82.4,A,Pass
+S107,Female,Electronics,Low,HSC,4.0,81.9,7.1,0.7,0,0,30,81.4,85.1,90.8,94.8,88.3,88.1,A,Pass
+S108,Female,Civil,Middle,Below 10th,2.0,78.6,7.2,2.0,1,0,15,51.1,44.9,47.4,55.4,52.1,50.2,C,Pass
+S109,Male,Civil,Middle,HSC,1.8,78.7,7.2,5.1,0,1,120,73.5,56.0,81.2,60.3,71.1,68.4,B,Pass
+S110,Male,Mechanical,Middle,Below 10th,0.6,78.2,9.3,5.3,0,0,90,28.3,29.1,28.6,23.8,33.7,28.7,F,Fail
+S111,Male,Electronics,Low,HSC,5.6,74.2,6.2,5.0,0,1,60,62.5,53.7,61.0,67.7,72.6,63.5,B,Pass
+S112,Male,Civil,Middle,Graduate,2.9,65.6,7.1,1.9,0,1,30,58.3,62.1,81.6,65.3,75.9,68.6,B,Pass
+S113,Female,Civil,Middle,Below 10th,6.1,100.0,5.5,2.9,0,0,45,51.9,55.2,54.2,62.6,65.9,58.0,C,Pass
+S114,Female,Civil,High,Post-Graduate,5.8,90.7,7.3,5.6,0,1,15,94.5,100.0,100.0,100.0,100.0,98.9,A+,Pass
+S115,Female,Mechanical,High,Graduate,3.0,63.3,8.1,2.0,0,0,15,69.6,83.9,88.3,77.3,96.9,83.2,A,Pass
+S116,Female,Computer Science,Middle,HSC,3.2,63.3,8.1,2.6,0,0,90,65.9,63.3,65.7,76.4,80.3,70.3,B+,Pass
+S117,Male,Computer Science,High,Post-Graduate,5.6,67.8,6.1,1.7,0,0,30,54.4,60.3,79.4,72.1,75.7,68.4,B,Pass
+S118,Male,Electronics,High,Below 10th,4.5,76.5,6.5,1.4,0,0,30,63.1,64.4,67.7,74.1,75.2,68.9,B,Pass
+S119,Female,Electronics,Middle,HSC,4.7,93.6,8.2,4.9,0,0,60,54.5,80.4,67.7,69.9,78.1,70.1,B+,Pass
+S120,Male,Civil,Low,Post-Graduate,1.2,90.2,6.7,4.0,0,1,45,42.9,64.6,65.6,68.6,72.8,62.9,B,Pass
+S121,Male,Computer Science,Middle,HSC,5.8,90.9,7.9,3.8,0,1,45,48.9,66.2,72.7,70.4,73.0,66.2,B,Pass
+S122,Female,Mechanical,Middle,Graduate,2.6,91.2,5.7,4.0,0,1,15,59.7,57.3,69.9,66.3,69.5,64.5,B,Pass
+S123,Male,Electronics,Low,Below 10th,0.5,91.5,8.3,4.6,0,1,30,44.7,50.1,47.9,61.4,51.0,51.0,C,Pass
+S124,Female,Mechanical,High,Graduate,3.1,86.3,7.9,5.4,0,0,30,78.2,87.2,92.0,91.4,86.0,87.0,A,Pass
+S125,Female,Computer Science,High,Graduate,5.0,82.4,7.3,3.1,0,1,30,68.1,78.8,82.4,94.1,89.6,82.6,A,Pass
+S126,Male,Electronics,Middle,HSC,8.0,74.3,5.9,2.6,0,1,15,93.1,94.6,98.9,98.9,100.0,97.1,A+,Pass
+S127,Female,Computer Science,Middle,HSC,3.5,51.6,6.6,1.6,0,0,90,47.4,53.2,64.4,68.0,58.3,58.3,C,Pass
+S128,Female,Computer Science,Middle,Graduate,1.8,74.2,7.0,4.7,0,1,60,34.2,46.3,42.1,36.6,43.1,40.5,D,Fail
+S129,Female,Civil,High,Graduate,8.0,100.0,7.1,2.3,1,1,45,63.7,71.5,68.3,59.8,62.6,65.2,B,Pass
+S130,Male,Computer Science,Middle,HSC,4.5,68.4,6.7,0.9,0,0,30,58.5,69.0,68.3,75.3,72.4,68.7,B,Pass
+S131,Male,Civil,Middle,Graduate,3.7,67.2,6.6,2.7,0,1,45,31.8,56.2,73.9,53.1,64.7,55.9,C,Fail
+S132,Female,Electronics,Low,Post-Graduate,2.3,90.2,7.0,3.1,0,1,30,49.6,49.9,52.4,48.8,53.4,50.8,C,Pass
+S133,Female,Computer Science,Low,HSC,2.4,77.1,8.3,4.3,1,1,15,47.1,48.4,62.4,56.1,60.6,54.9,C,Pass
+S134,Male,Mechanical,Middle,Graduate,6.9,69.3,4.6,4.6,0,0,45,34.8,37.8,43.3,34.2,35.0,37.0,F,Fail
+S135,Male,Computer Science,Low,HSC,3.7,97.8,5.3,2.0,0,1,45,74.3,68.0,69.9,73.8,76.4,72.5,B+,Pass
+S136,Female,Civil,Low,Graduate,3.2,84.7,5.1,1.9,0,0,120,63.9,76.8,81.1,81.2,85.6,77.7,B+,Pass
+S137,Female,Computer Science,Middle,Graduate,3.3,86.6,6.0,2.6,0,1,60,65.7,67.0,70.6,66.7,69.7,67.9,B,Pass
+S138,Male,Mechanical,Middle,Graduate,7.0,68.1,4.9,1.3,0,0,15,52.1,64.2,60.5,51.2,53.4,56.3,C,Pass
+S139,Female,Computer Science,Middle,Graduate,3.1,83.0,7.4,2.9,1,1,30,56.0,45.6,45.3,54.9,48.6,50.1,C,Pass
+S140,Female,Computer Science,High,Graduate,5.3,81.3,6.9,3.8,0,0,15,47.8,79.3,79.8,73.8,74.7,71.1,B+,Pass
+S141,Female,Civil,Middle,Graduate,4.7,86.9,6.5,3.2,0,1,15,52.3,62.2,73.5,51.6,73.6,62.6,B,Pass
+S142,Male,Electronics,Middle,Post-Graduate,4.6,92.1,6.1,0.7,0,1,30,50.6,52.0,71.0,51.6,56.2,56.3,C,Pass
+S143,Male,Mechanical,High,Post-Graduate,2.6,91.8,7.0,1.3,0,0,30,48.1,45.4,50.2,35.5,49.5,45.7,D,Pass
+S144,Male,Mechanical,Low,HSC,5.4,78.4,7.0,5.0,0,1,15,79.4,79.3,100.0,80.0,95.5,86.8,A,Pass
+S145,Female,Computer Science,Low,Post-Graduate,7.1,85.7,7.2,1.6,1,0,45,45.1,67.9,71.6,44.8,62.8,58.4,C,Pass
+S146,Male,Civil,High,Graduate,4.1,60.0,6.0,4.2,0,0,90,44.2,34.1,39.4,34.5,32.8,37.0,F,Fail
+S147,Male,Civil,High,HSC,2.5,85.0,7.5,4.0,0,0,60,56.3,63.5,68.9,71.2,80.7,68.1,B,Pass
+S148,Male,Computer Science,Low,HSC,1.9,85.6,5.2,2.6,0,0,15,53.0,69.5,61.5,64.0,66.6,62.9,B,Pass
+S149,Male,Electronics,Middle,Graduate,4.5,70.6,8.2,1.6,0,0,30,64.9,64.7,89.4,73.2,77.4,73.9,B+,Pass
+S150,Male,Computer Science,Low,Graduate,3.7,65.2,4.0,3.4,0,1,15,34.2,31.8,40.1,45.5,39.3,38.2,F,Fail
+S151,Male,Mechanical,Low,Below 10th,4.0,75.2,6.1,1.8,0,0,30,33.8,49.9,53.9,56.4,59.2,50.6,C,Fail
+S152,Female,Computer Science,Low,Graduate,4.2,59.0,5.5,2.8,1,1,90,64.5,71.8,89.7,69.6,84.6,76.0,B+,Pass
+S153,Female,Electronics,Middle,Below 10th,1.5,80.8,7.7,3.3,1,1,15,65.2,73.2,77.0,68.4,76.6,72.1,B+,Pass
+S154,Male,Mechanical,Middle,HSC,5.6,80.1,5.2,2.0,0,1,60,44.1,50.6,52.9,52.9,53.6,50.8,C,Pass
+S155,Male,Mechanical,High,Graduate,4.6,62.7,8.8,2.8,1,1,30,82.3,85.4,90.1,87.4,89.7,87.0,A,Pass
+S156,Male,Computer Science,Middle,Graduate,4.1,76.7,5.1,2.6,0,0,45,55.0,56.3,63.2,66.6,60.5,60.3,B,Pass
+S157,Female,Civil,Low,HSC,4.6,90.9,9.0,1.2,0,1,60,80.8,88.6,75.1,75.8,88.7,81.8,A,Pass
+S158,Female,Computer Science,Middle,Below 10th,5.9,90.9,7.3,2.8,1,0,30,59.0,63.8,63.9,54.3,69.9,62.2,B,Pass
+S159,Female,Mechanical,Low,Graduate,4.3,90.1,6.8,2.1,0,1,30,62.9,63.3,68.3,75.1,62.9,66.5,B,Pass
+S160,Male,Electronics,Low,Post-Graduate,2.7,73.9,7.3,0.4,0,0,60,50.7,70.1,58.6,61.9,60.4,60.3,B,Pass
+S161,Male,Computer Science,Middle,Graduate,6.3,71.3,9.2,2.6,1,0,15,49.6,44.3,68.7,65.4,56.8,57.0,C,Pass
+S162,Female,Mechanical,Middle,HSC,3.4,70.5,7.8,2.7,0,0,15,60.8,78.4,85.1,82.0,88.9,79.0,B+,Pass
+S163,Female,Mechanical,Low,Graduate,2.9,84.3,4.3,2.2,1,1,30,11.5,25.5,30.1,16.9,33.9,23.6,F,Fail
+S164,Male,Mechanical,Middle,Graduate,1.4,100.0,8.1,0.0,0,0,30,71.0,57.9,78.0,82.8,77.2,73.4,B+,Pass
+S165,Female,Civil,Low,Post-Graduate,4.2,95.7,7.1,4.3,0,0,30,49.6,34.8,50.4,61.4,40.8,47.4,D,Fail
+S166,Female,Computer Science,Middle,Graduate,2.3,98.2,5.0,4.1,0,0,30,30.7,53.5,52.0,63.8,48.4,49.7,D,Fail
+S167,Female,Computer Science,Middle,Post-Graduate,3.3,94.9,7.6,4.1,0,0,90,64.6,67.4,71.0,78.1,80.8,72.4,B+,Pass
+S168,Female,Computer Science,Low,HSC,5.0,53.4,5.5,3.6,0,0,30,44.4,57.6,58.5,47.3,68.0,55.2,C,Pass
+S169,Male,Electronics,Middle,HSC,4.3,73.2,7.0,1.2,0,1,30,72.0,88.9,100.0,90.4,100.0,90.3,A+,Pass
+S170,Male,Electronics,Low,HSC,6.0,69.9,7.1,3.3,0,0,60,66.2,70.4,74.4,79.4,75.6,73.2,B+,Pass
+S171,Male,Electronics,Middle,Graduate,4.7,93.5,6.1,1.7,0,0,60,72.0,79.2,87.6,78.6,86.3,80.7,A,Pass
+S172,Male,Electronics,Low,Post-Graduate,3.5,99.6,7.5,6.4,0,1,60,50.0,56.8,49.4,59.5,59.5,55.0,C,Pass
+S173,Female,Computer Science,Middle,Graduate,3.6,66.7,5.7,2.3,0,0,120,67.4,60.2,69.5,76.7,83.1,71.4,B+,Pass
+S174,Male,Computer Science,Middle,Graduate,3.3,76.5,7.0,4.1,0,1,15,53.8,61.7,69.0,58.6,73.0,63.2,B,Pass
+S175,Female,Electronics,High,Below 10th,5.4,83.8,6.2,0.8,1,0,30,71.7,75.4,74.1,69.3,70.9,72.3,B+,Pass
+S176,Male,Computer Science,Middle,Graduate,4.2,69.2,6.6,1.3,0,1,60,50.8,57.4,67.8,62.5,70.9,61.9,B,Pass
+S177,Male,Electronics,Low,Graduate,3.5,67.2,8.9,2.3,0,0,120,37.7,48.8,58.3,54.2,55.8,51.0,C,Pass
+S178,Male,Civil,Middle,Graduate,5.7,66.5,6.9,4.2,0,0,15,36.9,31.3,35.8,33.1,24.6,32.3,F,Fail
+S179,Male,Computer Science,Middle,HSC,4.4,88.4,5.6,3.9,1,0,60,46.2,46.6,56.1,46.1,50.9,49.2,D,Pass
+S180,Female,Mechanical,High,Graduate,3.4,63.3,6.7,3.5,1,1,30,41.2,43.5,45.8,56.4,62.0,49.8,D,Pass
+S181,Female,Mechanical,Low,Graduate,1.5,91.9,6.0,0.3,1,0,30,52.8,65.9,68.7,57.9,71.5,63.4,B,Pass
+S182,Male,Computer Science,Middle,Graduate,5.0,77.2,6.8,4.8,0,0,60,74.7,74.6,86.1,85.2,79.8,80.1,A,Pass
+S183,Female,Electronics,High,Graduate,4.6,86.5,7.0,1.7,0,0,60,81.0,100.0,96.7,100.0,100.0,95.5,A+,Pass
+S184,Male,Civil,Middle,Graduate,4.3,97.6,6.9,5.5,0,1,15,72.4,63.4,81.6,74.8,86.0,75.6,B+,Pass
+S185,Male,Computer Science,Middle,Post-Graduate,3.4,66.6,6.9,5.9,0,0,30,67.1,76.1,75.7,82.2,82.8,76.8,B+,Pass
+S186,Male,Mechanical,Middle,Graduate,2.7,64.6,6.2,4.3,1,0,120,40.7,59.9,68.2,67.6,57.0,58.7,C,Pass
+S187,Male,Civil,Low,Post-Graduate,3.8,82.0,7.3,4.6,0,0,45,61.2,71.5,84.1,68.7,81.5,73.4,B+,Pass
+S188,Male,Electronics,High,Graduate,4.6,61.6,8.0,1.2,0,0,45,77.3,66.4,83.6,83.3,88.3,79.8,B+,Pass
+S189,Female,Civil,Middle,Graduate,4.0,65.8,6.1,7.0,0,1,30,37.6,52.6,68.9,54.8,62.6,55.3,C,Pass
+S190,Female,Mechanical,High,HSC,3.9,74.4,6.7,3.4,1,1,30,60.4,49.7,52.9,49.2,49.1,52.3,C,Pass
+S191,Male,Electronics,Middle,Below 10th,3.4,78.2,6.9,4.6,0,1,30,52.1,63.7,70.8,70.0,87.6,68.8,B,Pass
+S192,Male,Mechanical,Middle,Post-Graduate,4.8,58.6,8.2,1.8,0,1,15,98.3,100.0,100.0,100.0,100.0,99.7,A+,Pass
+S193,Male,Electronics,Low,HSC,4.6,70.7,8.0,3.0,0,0,30,48.8,82.8,82.6,77.4,74.3,73.2,B+,Pass
+S194,Male,Mechanical,Middle,Below 10th,2.8,84.2,6.0,1.3,1,1,45,69.0,76.0,77.2,76.5,81.6,76.1,B+,Pass
+S195,Male,Computer Science,Middle,Graduate,5.6,94.8,6.9,2.7,1,0,45,43.7,51.0,62.3,47.4,43.7,49.6,D,Pass
+S196,Male,Civil,High,Post-Graduate,5.6,48.6,5.2,3.1,0,1,45,65.5,74.4,76.4,69.5,70.9,71.3,B+,Pass
+S197,Female,Electronics,Low,Graduate,5.7,94.3,5.7,3.5,0,1,30,71.2,76.9,79.4,79.1,83.5,78.0,B+,Pass
+S198,Male,Computer Science,Low,Post-Graduate,4.0,88.3,6.8,5.2,0,0,30,61.2,66.0,67.1,66.3,91.7,70.5,B+,Pass
+S199,Female,Electronics,Low,Post-Graduate,3.9,60.8,7.5,3.8,1,1,90,56.8,51.3,57.4,45.6,52.2,52.7,C,Pass
+S200,Female,Civil,Middle,Graduate,2.1,55.5,7.8,3.5,0,0,90,37.3,33.8,48.9,42.2,43.9,41.2,D,Fail
